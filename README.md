@@ -40,3 +40,23 @@ These decisions apply to the file Northwind sends to PredictAI.
 | 3 | Hight data Retention period, An attacker who breaches PredictAI could link named patients to sensitive appointment types, and keeping records for 24 months could increase the number exposed. | **High** |
 | 4 | Someone who reads the draft text on a lock screen could learn why Maria is visiting the clinic because the message includes her name and the reason for the visit hence revealing exposing patients personal life. | **High** |
 | 5 | The untested scoring cutoff could leave patients likely to miss appointments without a Smart Reminder which reduces the desired outcome of preventing potential no shows. | **Medium** |
+
+### Deliverable 3. Launch Conditions
+
+#### Must be true before 15 January 2027
+
+| # | Launch condition |
+|---|---|
+| 1 | **Sign the Business Associate Agreement (BAA).** Legal confirms that Northwind and PredictAI have both signed the BAA, that it covers Smart Reminders, and that it’s in effect before Northwind sends any real patient data. |
+| 2 | **Limit how PredictAI uses and keeps patient data.** Legal confirms the signed terms let PredictAI use the data only to score appointments, prohibit model training with patients data, and replace the 24 month default with a shorter deletion deadline. |
+| 3 | **Test the export.** Run the actual export process with fictional patient records and checks that only approved fields and values are included. If unapproved details appear, fix the export and retest before sending real data. |
+| 4 | **Check PredictAI’s safeguards.** Security verifies that only authorized PredictAI staff can access the patient records they need for their jobs. Any serious access issue must be fixed and retested before launch. |
+| 5 | **Use a simpler reminder text.** Replace the draft with the message below and check how it appears on a lock screen. The text keeps Maria’s first name and leaves out the clinic name, appointment time, and reason for the visit.<br><br>Hi Maria, you have an upcoming appointment. Please check your patient portal for details. |
+| 6 | **Test the scoring rule.** Use past appointments to check how many patients who missed their visits scored above 70 and how many patients who showed up would also have qualified for a text. Use the results to decide whether to keep the cutoff for the pilot. |
+
+#### Within 90 days after launch
+
+| # | Launch condition |
+|---|---|
+| 7 | **Check whether Smart Reminders reduce no-shows.** Compare missed appointment rates for similar groups with and without Smart Reminders. Both groups continue whatever reminder process their clinic already uses, if any. |
+| 8 | **Follow up on PredictAI’s SOC 2 Type II report.** Review the report if it’s available. If it’s still pending, review recent evidence that PredictAI’s safeguards are working. Fix any serious gaps before adding more clinics. |
