@@ -70,3 +70,10 @@ These decisions apply to the file Northwind sends to PredictAI.
 | 3 | What is your Retention period for appointment files and backups, and when they’re deleted? | Retention settings and recent deletion test results. |
 | 4 | Can you share your March 2026 SOC 2 Type I report so we can check whether it covers the service we’ll use? | The report and its scope. |
 | 5 | Can you show how many patients who missed their appointments and how many who showed up scored above 70, using only the fields we plan to send? | Test results showing the counts for both groups. |
+
+
+### Deliverable 5. Note to the Head of Product
+
+**My recommendation is to go ahead with a limited pilot on 15 January 2027 if the launch conditions are met.** Before we send any patient data, we need a signed agreement with PredictAI that limits how it uses the data and how long it keeps it. We also need to verify PredictAI’s safeguards, check that the export contains only approved fields, and test the scoring cutoff. The reminder should direct patients to their portal for details.
+
+If any of these checks are still open on 15 January 2027, we should delay the pilot and request further explanation. Within 90 days of launch, we’ll check whether Smart Reminders reduced missed appointments.
