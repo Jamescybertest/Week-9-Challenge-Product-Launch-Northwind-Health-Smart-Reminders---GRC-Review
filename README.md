@@ -51,12 +51,12 @@ These decisions apply to the file Northwind sends to PredictAI.
 | 2 | **Limit how PredictAI uses and keeps patient data.** Legal confirms the signed terms let PredictAI use the data only to score appointments, prohibit model training with patients data, and replace the 24 month default with a shorter deletion deadline. |
 | 3 | **Test the export.** Run the actual export process with fictional patient records and checks that only approved fields and values are included. If unapproved details appear, fix the export and retest before sending real data. |
 | 4 | **Check PredictAI’s safeguards.** Security verifies that only authorized PredictAI staff can access the patient records they need for their jobs. Any serious access issue must be fixed and retested before launch. |
-| 5 | **Use a simpler reminder text.** Replace the draft with the message below and check how it appears on a lock screen. The text keeps Maria’s first name and leaves out the clinic name, appointment time, and reason for the visit.<br><br>Hi Maria, you have an upcoming appointment. Please check your patient portal for details. |
+| 5 | **Use a different reminder text.** Replace the original draft message and check how it appears on a lock screen. The text keeps Maria’s first name and leaves out the clinic name, appointment time, and reason for the visit.<br><br>Hi Maria, you have an upcoming appointment. Please check your patient portal for details. |
 | 6 | **Test the scoring rule.** Use past appointments to check how many patients who missed their visits scored above 70 and how many patients who showed up would also have qualified for a text. Use the results to decide whether to keep the cutoff for the pilot. |
 
 #### Within 90 days after launch
 
 | # | Launch condition |
 |---|---|
-| 7 | **Check whether Smart Reminders reduce no-shows.** Compare missed appointment rates for similar groups with and without Smart Reminders. Both groups continue whatever reminder process their clinic already uses, if any. |
+| 7 | **Check whether Smart Reminders reduce no shows.** Compare missed appointment rates for similar groups with and without Smart Reminders. Both groups continue whatever reminder process their clinic already uses, if any. |
 | 8 | **Follow up on PredictAI’s SOC 2 Type II report.** Review the report if it’s available. If it’s still pending, review recent evidence that PredictAI’s safeguards are working. Fix any serious gaps before adding more clinics. |
