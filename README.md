@@ -60,3 +60,13 @@ These decisions apply to the file Northwind sends to PredictAI.
 |---|---|
 | 7 | **Check whether Smart Reminders reduce no shows.** Compare missed appointment rates for similar groups with and without Smart Reminders. Both groups continue whatever reminder process their clinic already uses, if any. |
 | 8 | **Follow up on PredictAI’s SOC 2 Type II report.** Review the report if it’s available. If it’s still pending, review recent evidence that PredictAI’s safeguards are working. Fix any serious gaps before adding more clinics. |
+
+### Deliverable 4. Five Questions for PredictAI
+
+| # | Question | Evidence |
+|---|---|---|
+| 1 | Can you provide Business Associate Agreement and contract terms that limit our patient data to appointment scoring and prohibit model training? | Draft agreement and the relevant contract clauses. |
+| 2 | Provide a list of support staff in the US and India who can access patient data and why they need it? | A recent access review showing permissions and approvals. |
+| 3 | What is your Retention period for appointment files and backups, and when they’re deleted? | Retention settings and recent deletion test results. |
+| 4 | Can you share your March 2026 SOC 2 Type I report so we can check whether it covers the service we’ll use? | The report and its scope. |
+| 5 | Can you show how many patients who missed their appointments and how many who showed up scored above 70, using only the fields we plan to send? | Test results showing the counts for both groups. |
