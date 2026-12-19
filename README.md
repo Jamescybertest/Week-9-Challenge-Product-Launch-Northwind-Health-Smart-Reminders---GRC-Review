@@ -47,7 +47,7 @@ These decisions apply to the file Northwind sends to PredictAI.
 
 | # | Launch condition |
 |---|---|
-| 1 | **Sign the Business Associate Agreement (BAA).** Legal confirms that Northwind and PredictAI have both signed the BAA, that it covers Smart Reminders, and that it’s in effect before Northwind sends any real patient data. |
+| 1 | **Sign the Business Associate Agreement (BAA) and check clinic contracts.** Legal confirms that Northwind and PredictAI have both signed the BAA, that it covers Smart Reminders, and and each pilot clinic’s contract allows PredictAI to receive patient data for appointment scoring. Legal also confirms any required clinic approvals are in place. |
 | 2 | **Limit how PredictAI uses and keeps patient data.** Legal confirms that the signed terms allow PredictAI to use patient data only to score appointments, prohibit PredictAI from using it to train models, and require PredictAI to delete the data within 30 days of scoring.  |
 | 3 | **Test the export.** Run the actual export process with fictional patient records and checks that only approved fields and values are included. If unapproved details appear, fix the export and retest before sending real data. |
 | 4 | **Check PredictAI’s safeguards.** Security verifies that only authorized PredictAI staff can access the patient records they need for their jobs. Any serious access issue must be fixed and retested before launch. |
