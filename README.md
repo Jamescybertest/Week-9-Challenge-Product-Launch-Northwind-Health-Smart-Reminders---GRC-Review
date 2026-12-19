@@ -48,7 +48,7 @@ These decisions apply to the file Northwind sends to PredictAI.
 | # | Launch condition |
 |---|---|
 | 1 | **Sign the Business Associate Agreement (BAA).** Legal confirms that Northwind and PredictAI have both signed the BAA, that it covers Smart Reminders, and that it’s in effect before Northwind sends any real patient data. |
-| 2 | **Limit how PredictAI uses and keeps patient data.** Legal confirms the signed terms let PredictAI use the data only to score appointments, prohibit model training with patients data, and replace the 24 month default with deleting within 30 days of scoring, confirmed in writing. |
+| 2 | **Limit how PredictAI uses and keeps patient data.** Legal confirms that the signed terms allow PredictAI to use patient data only to score appointments, prohibit PredictAI from using it to train models, and require PredictAI to delete the data within 30 days of scoring.  |
 | 3 | **Test the export.** Run the actual export process with fictional patient records and checks that only approved fields and values are included. If unapproved details appear, fix the export and retest before sending real data. |
 | 4 | **Check PredictAI’s safeguards.** Security verifies that only authorized PredictAI staff can access the patient records they need for their jobs. Any serious access issue must be fixed and retested before launch. |
 | 5 | **Use a different reminder text.** Replace the original draft message and check how it appears on a lock screen. The text keeps Maria’s first name and leaves out the clinic name, appointment time, and reason for the visit.<br><br>Hi Maria, You have an appointment at Eastside Clinic tomorrow at 9:30. Reply C to confirm. |
